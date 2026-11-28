@@ -357,7 +357,7 @@ const sg=new THREE.BufferGeometry();sg.setAttribute("position",new THREE.BufferA
 const sc=document.createElement("canvas");sc.width=sc.height=32;const sx=sc.getContext("2d"),gr=sx.createRadialGradient(16,16,0,16,16,16);gr.addColorStop(0,"#fff");gr.addColorStop(1,"rgba(255,255,255,0)");sx.fillStyle=gr;sx.fillRect(0,0,32,32);
 const spm=new THREE.PointsMaterial({size:.07,map:new THREE.CanvasTexture(sc),transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,color:0x4FB6FF,opacity:.7});const spk=new THREE.Points(sg,spm);scene.add(spk);
 let W=1,H=1,mob=false;
-function size(){W=hero.clientWidth;H=hero.clientHeight;mob=W<1000;R.setSize(W,H,false);cam.aspect=W/H;if(!mob)cam.setViewOffset(W,H,-W*.12,0,W,H);else cam.setViewOffset(W,H,0,-H*.16,W,H);cam.updateProjectionMatrix()}
+function size(){W=hero.clientWidth;H=hero.clientHeight;mob=W<1000;R.setSize(W,H,false);cam.aspect=W/H;if(!mob)cam.setViewOffset(W,H,-W*.12,0,W,H);else cam.setViewOffset(W,H,0,H*.24,W,H);cam.updateProjectionMatrix()}
 size();addEventListener("resize",size);
 const target=new THREE.Color("#4FB6FF");window.setAmb=c=>target.set(c);
 let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
