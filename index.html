@@ -177,7 +177,7 @@ const names=[["Rimini","Via Norvegia 1"],["Ancona","Via Albertini 26"],["Monteco
 for(let i=0;i<3;i++){const a=Math.PI/2+i*Math.PI*2/3;const o=new THREE.Mesh(new THREE.SphereGeometry(.09,16,12),orbM);o.position.set(Math.cos(a)*(R+.25),Math.sin(a)*(R+.25),.5);G.add(o);
  const el=document.createElement("div");el.className="lb";el.innerHTML=`<b>${names[i][0]}</b>${names[i][1]}`;labs.appendChild(el);orbs.push({o,el,a});}
 const key=new THREE.DirectionalLight(0xffffff,2);key.position.set(4,6,8);scene.add(key);
-function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();G.position.x=w>900?2.6:0;G.position.y=w>900?.4:1.2;const s=w<600?.75:1;G.scale.setScalar(s);}
+function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();G.position.x=w>900?2.8:0;G.position.y=w>900?-.35:.9;const s=w<600?.65:.82;G.scale.setScalar(s);}
 addEventListener("resize",resize);resize();
 let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;},{passive:true});
 const clock=new THREE.Clock();const v=new THREE.Vector3();
