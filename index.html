@@ -2,191 +2,371 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Delta Motors · Marche e Romagna (demo)</title>
+<meta name="color-scheme" content="only light">
+<title>Delta Motors · Ancona, Montecosaro, Rimini (demo)</title>
 <meta name="description" content="Demo di restyling non ufficiale per Delta Motors S.p.A., realizzata da CarlHost.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
 <style>
-:root{--deep:#0C1116;--deep2:#141B22;--silver:#C7CDD3;--pale:#EEF0F2;--ink:#0C1116;--ice:#9FD0E6;--muted:#5f6871;--line:rgba(12,17,22,.12)}
+:root{--m:#070A12;--m2:#0E1320;--m3:#161C2B;--amb:#4FB6FF;--w:#F4F5F7;--ink:#0B0E14;--muted:#5D6470;--mutD:#9099A8;--line:rgba(11,14,20,.1);--lineD:rgba(255,255,255,.09)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Jost,system-ui,sans-serif;background:var(--pale);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:4px}
-.it{font-family:Italiana,serif;font-weight:400;letter-spacing:.01em;line-height:1}
-.demo{background:#06090c;color:#aab4be;font-size:12.5px;text-align:center;padding:7px 14px;position:relative;z-index:60}.demo b{color:#fff}.demo a{color:var(--ice)}
-.top{position:fixed;top:31px;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,44px);pointer-events:none}
-.top>*{pointer-events:auto;background:rgba(12,17,22,.66);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#fff}
-.logo{padding:10px 20px;text-decoration:none;font-family:Italiana;font-size:21px;letter-spacing:.08em}
-.nav{display:flex;gap:2px;padding:5px}
-.nav a{text-decoration:none;font-size:14px;padding:9px 13px;border-radius:999px;font-weight:500}
-.nav a:hover{background:rgba(255,255,255,.08)}
-.nav .wa{background:#fff;color:var(--ink);font-weight:600}
-@media(max-width:860px){.nav a:not(.wa){display:none}}
-.hero{position:relative;height:100vh;min-height:640px;background:radial-gradient(70% 60% at 65% 45%,#1d2a36 0%,var(--deep) 70%);overflow:hidden}
-#gl{position:absolute;inset:0;width:100%;height:100%}
-.labs{position:absolute;inset:0;pointer-events:none}
-.lb{position:absolute;transform:translate(-50%,-50%);color:#dfe7ee;font-size:12.5px;text-align:center;letter-spacing:.06em;transition:opacity .4s;white-space:nowrap}
-.lb b{display:block;font-family:Italiana;font-size:22px;letter-spacing:.04em;color:#fff}
-.hc{position:absolute;left:clamp(16px,4vw,44px);bottom:clamp(30px,8vh,80px);max-width:560px;color:#fff;z-index:2}
-.hc h1{font-size:clamp(48px,6.4vw,104px)}
-.hc p{margin-top:18px;font-size:clamp(16px,1.3vw,19px);color:#c9d2da;font-weight:300;max-width:470px}
-.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid transparent}
-.btn.w{background:#fff;color:var(--ink)}.btn.w:hover{background:var(--ice)}
-.btn.g{border-color:rgba(255,255,255,.4);color:#fff}.btn.g:hover{border-color:#fff}
-.btn.k{background:var(--ink);color:#fff}
+html{scroll-behavior:smooth}
+body{background:var(--w);color:var(--ink);font-family:Urbanist,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--amb);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1320px,100% - 48px);margin-inline:auto}
+.demo{position:relative;z-index:60;background:#000;color:#aab2bf;font-size:12.5px;text-align:center;padding:7px 16px}
+.demo a{color:#fff;text-decoration:underline}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.02}
+.thin{font-weight:300;font-style:italic}
+.h2{font-size:clamp(38px,5vw,76px)}
+.lead{font-size:clamp(17px,1.35vw,20px);color:var(--muted);max-width:580px;margin-top:18px}
+.dk{background:var(--m);color:#fff}.dk .lead{color:var(--mutD)}
+.sec{padding:clamp(80px,10vw,140px) 0}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:clamp(34px,4.5vw,60px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap;transition:transform .2s,background .2s,box-shadow .3s,border-color .2s}
 .btn svg{width:18px;height:18px}
-.award{position:absolute;right:clamp(16px,4vw,44px);bottom:clamp(30px,8vh,80px);z-index:2;color:#fff;text-align:right;max-width:260px}
-.award b{font-family:Italiana;font-size:26px;display:block}
-.award span{font-size:13px;color:#aab4be}
-@media(max-width:760px){.award{display:none}}
-.sec{max-width:1280px;margin:0 auto;padding:clamp(80px,10vw,140px) clamp(16px,4vw,44px)}
-.sec h2{font-size:clamp(42px,5.6vw,88px)}
-.sub{margin-top:16px;max-width:600px;font-size:clamp(16px,1.3vw,18.5px);color:#47505a;font-weight:300}
-.stock{display:grid;grid-template-columns:auto 1fr;gap:clamp(30px,6vw,80px);align-items:end;margin-top:30px}
-.stock .n{font-family:Italiana;font-size:clamp(120px,16vw,240px);line-height:.8}
-.bars{display:flex;flex-direction:column;gap:8px;padding-bottom:16px}
-.bar{display:grid;grid-template-columns:150px 1fr 44px;gap:12px;align-items:center;font-size:15px}
-.bar i{height:8px;border-radius:4px;background:var(--ink);display:block}
-.bar b{text-align:right;font-weight:600}
-.note{font-size:13px;color:var(--muted);margin-top:8px}
-@media(max-width:800px){.stock{grid-template-columns:1fr}}
-.sedi{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
-.sd{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:6px}
-.sd h3{font-family:Italiana;font-size:36px;line-height:1}
-.sd .ad{color:var(--muted);font-size:14.5px}
-.sd dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;margin-top:10px}
-.sd dt{color:var(--muted)}
-.sd .row{display:flex;gap:8px;margin-top:auto;padding-top:14px;flex-wrap:wrap}
-.sd .row a{text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
-.sd .row a.w{background:#1f8a5b;color:#fff;border-color:#1f8a5b}
-@media(max-width:900px){.sedi{grid-template-columns:1fr}}
-.brands{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:44px}
-.brands div{background:#fff;padding:26px}
-.brands h3{font-family:Italiana;font-size:30px}
-.brands p{font-size:14.5px;color:var(--muted);margin-top:6px}
-@media(max-width:800px){.brands{grid-template-columns:1fr}}
-.dark{background:var(--deep);color:#fff}
-.dark .sec{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
-.dark .sub{color:#aab4be}
-.box{background:var(--deep2);border:1px solid rgba(255,255,255,.07);border-radius:22px;padding:clamp(20px,3vw,28px)}
-.box .l{font-size:13px;color:#8f9aa5;margin-bottom:8px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.chips button{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:9px 14px;font-size:14.5px}
-.chips button.on{background:#fff;color:var(--ink);font-weight:600}
-.bub{background:#DCF8C6;color:#111b21;border-radius:14px 14px 4px 14px;padding:14px 16px;font-size:15px;margin-bottom:8px}
-.route{font-size:13px;color:#8f9aa5;margin-bottom:16px}
-@media(max-width:860px){.dark .sec{grid-template-columns:1fr}}
-footer{background:#06090c;color:#87919b;font-size:13.5px}
-footer .in{max-width:1280px;margin:0 auto;padding:40px clamp(16px,4vw,44px);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
-footer b{color:#fff}
-.rv{opacity:0;transform:translateY(22px);transition:opacity .9s,transform 1s cubic-bezier(.16,1,.3,1)}.rv.in{opacity:1;transform:none}
+.ba{background:#fff;color:var(--ink);box-shadow:0 0 0 0 var(--amb),0 0 34px -6px var(--amb)}
+.ba:hover{transform:translateY(-1px);box-shadow:0 0 0 2px var(--amb),0 0 44px -4px var(--amb)}
+.bo{border:1px solid rgba(255,255,255,.25);color:#fff}.bo:hover{border-color:#fff}
+.bk{background:var(--ink);color:#fff}.bk:hover{background:#252b36}
+.bl{background:#fff;box-shadow:0 0 0 1px var(--line)}.bl:hover{box-shadow:0 0 0 1px var(--ink)}
+
+.nav{position:fixed;left:0;right:0;top:0;z-index:50;color:#fff;transition:background .35s,color .35s,box-shadow .35s}
+.nav.solid{background:rgba(244,245,247,.86);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;height:72px;gap:24px}
+.logo b{font-size:20px;font-weight:800;letter-spacing:.18em}
+.logo span{display:block;font-size:11.5px;opacity:.65;margin-top:1px;letter-spacing:.02em}
+.nav nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+.nl{padding:9px 14px;border-radius:999px;font-size:15px;font-weight:600;transition:background .2s}
+.nl:hover{background:rgba(127,127,127,.16)}
+.nav .btn{padding:11px 18px;margin-left:10px}
+.nav.solid .ba{background:var(--ink);color:#fff}
+.burger{display:none;margin-left:auto;width:44px;height:44px}
+.burger i{display:block;width:20px;height:2px;background:currentColor;margin:5px auto}
+.mm{position:fixed;inset:0;z-index:70;background:var(--m);color:#fff;padding:24px;display:flex;flex-direction:column;transform:translateY(-100%);transition:transform .5s cubic-bezier(.2,.8,.1,1)}
+.mm.open{transform:none}
+.mm a{font-size:32px;font-weight:600;padding:10px 0;border-bottom:1px solid var(--lineD)}
+.mm .x{align-self:flex-end;width:44px;height:44px;font-size:28px}
+
+.hero{position:relative;height:calc(100vh - 31px);min-height:660px;background:radial-gradient(80% 70% at 60% 50%,#0f1526 0%,#070a12 72%);color:#fff;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .sh{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(7,10,18,.85) 0%,rgba(7,10,18,.3) 45%,rgba(7,10,18,0) 70%),linear-gradient(0deg,rgba(7,10,18,.9),rgba(7,10,18,0) 30%)}
+.hc{position:absolute;inset:0;display:flex;align-items:center;pointer-events:none}
+.hc .l{max-width:620px;pointer-events:auto}
+.kick{font-size:14px;color:var(--mutD);font-weight:600;letter-spacing:.02em}
+.hero h1{font-size:clamp(46px,6vw,96px);margin-top:16px}
+.hsub{color:#b9c1ce;font-size:clamp(17px,1.3vw,19px);max-width:500px;margin-top:22px}
+.hb{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.amb{position:absolute;right:max(24px,calc((100vw - 1320px)/2));bottom:30px;display:flex;align-items:center;gap:14px;padding:10px 14px 10px 18px;border-radius:999px;background:rgba(14,19,32,.7);border:1px solid var(--lineD);backdrop-filter:blur(14px)}
+.amb span{font-size:13px;color:var(--mutD);font-weight:600}
+.amb .sw{display:flex;gap:8px}
+.amb button{width:26px;height:26px;border-radius:50%;background:var(--c);box-shadow:0 0 14px -2px var(--c);transition:transform .2s,box-shadow .2s;position:relative}
+.amb button[aria-pressed=true]{transform:scale(1.18);box-shadow:0 0 0 2px #fff,0 0 20px 0 var(--c)}
+.amb b{font-size:13.5px;min-width:78px}
+.hstat{position:absolute;left:0;right:0;bottom:30px;pointer-events:none}
+.hstat .wrap{display:flex;gap:34px}
+.hstat b{display:block;font-size:30px;letter-spacing:-.03em;line-height:1}
+.hstat small{font-size:13px;color:var(--mutD)}
+
+/* glc */
+.glc{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(24px,4vw,60px);align-items:center}
+.glc .ph{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:16/10}
+.glc .ph img{width:100%;height:100%;object-fit:cover}
+.glc .ph::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 120px -20px var(--amb);opacity:.55;transition:box-shadow 1s}
+.offer{margin-top:24px;border-radius:20px;background:var(--m2);border:1px solid var(--lineD);padding:22px}
+.offer .p{font-size:52px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.offer .p small{font-size:18px;font-weight:500;color:var(--mutD);margin-left:6px}
+.offer ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin-top:14px;font-size:14px;color:var(--mutD)}
+.offer ul b{color:#fff;font-weight:600}
+.offer .nt{font-size:12.5px;color:#6f7888;margin-top:12px}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.thumbs img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;opacity:.75;transition:opacity .2s;cursor:pointer}
+.thumbs img:hover,.thumbs img.on{opacity:1;outline:2px solid var(--amb);outline-offset:2px}
+
+/* stock */
+.fl{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;margin-bottom:22px}
+.cnt{display:flex;align-items:center;gap:8px;padding:0 18px;border-radius:14px;background:#fff;box-shadow:0 0 0 1px var(--line);font-size:14px;color:var(--muted);white-space:nowrap}
+.cnt b{color:var(--ink);font-size:20px}
+.cars{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.car{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.car:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--ink),0 24px 40px -26px rgba(0,0,0,.4)}
+.car .im{aspect-ratio:4/3;background:#e9ebef;overflow:hidden}
+.car .im img{width:100%;height:100%;object-fit:cover}
+.car .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.car .tg{align-self:flex-start;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--w);text-transform:capitalize}
+.car .tg.nuova{background:var(--ink);color:#fff}
+.car b{font-size:16px;line-height:1.25}
+.car .pr{margin-top:auto;padding-top:8px;display:flex;align-items:baseline;gap:8px}
+.car .pr strong{font-size:20px;letter-spacing:-.02em}
+.car .pr s{font-size:13px;color:var(--muted)}
+.more{display:flex;justify-content:center;margin-top:30px}
+
+/* motorsport */
+.ms{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.ms figure{position:relative;border-radius:24px;overflow:hidden}
+.ms img{width:100%;height:100%;object-fit:cover}
+.m1{grid-column:span 8;min-height:440px}.m2{grid-column:span 4}.m3{grid-column:span 4}.m4{grid-column:span 8;min-height:300px;background:var(--m2);border:1px solid var(--lineD);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;justify-content:flex-end}
+.ms figcaption{position:absolute;left:18px;bottom:16px;font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;background:rgba(7,10,18,.7);backdrop-filter:blur(8px)}
+
+/* sedi */
+.sedi{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,60px);align-items:stretch}
+.sph{position:relative;border-radius:26px;overflow:hidden;min-height:520px}
+.sph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sph figcaption{position:absolute;left:18px;bottom:16px;font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.85);color:var(--ink)}
+.slist{display:grid;gap:12px}
+.sd{background:#fff;border-radius:20px;box-shadow:0 0 0 1px var(--line);padding:22px 24px}
+.sd .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sd h3{font-size:28px}
+.st{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;background:var(--w)}
+.st i{width:8px;height:8px;border-radius:50%;background:#b3b8be}
+.st.open i{background:#21b45b;box-shadow:0 0 0 3px rgba(33,180,91,.2)}
+.sd p{color:var(--muted);font-size:15px;margin-top:4px}
+.sd .hr{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;margin-top:12px;font-size:14px}
+.sd .hr span{color:var(--muted)}
+.sd .ac{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.sd .ac .btn{padding:10px 16px;font-size:14px}
+
+/* services */
+.svs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sv{border-radius:20px;background:#fff;box-shadow:0 0 0 1px var(--line);padding:24px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .25s}
+.sv:hover{box-shadow:0 0 0 1px var(--ink)}
+.sv b{font-size:20px;letter-spacing:-.02em}
+.sv span{color:var(--muted);font-size:15px}
+.sv em{font-style:normal;font-weight:700;font-size:14px;margin-top:auto}
+
+/* dropdown */
+.dd{position:relative}
+.ddb{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:12px 44px 12px 16px;border-radius:14px;background:#fff;border:1px solid var(--line);text-align:left;position:relative;transition:border-color .2s,box-shadow .2s}
+.ddb:hover{border-color:rgba(11,14,20,.3)}
+.ddb[aria-expanded=true]{border-color:var(--ink);box-shadow:0 0 0 4px rgba(11,14,20,.06)}
+.ddb small{font-size:12px;color:var(--muted);font-weight:600}
+.ddb b{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ddb svg{position:absolute;right:16px;top:50%;width:14px;height:14px;margin-top:-7px;transition:transform .3s}
+.ddb[aria-expanded=true] svg{transform:rotate(180deg)}
+.ddl{position:absolute;z-index:30;top:calc(100% + 8px);left:0;right:0;max-height:300px;overflow:auto;list-style:none;background:#fff;color:var(--ink);border-radius:16px;padding:6px;box-shadow:0 24px 60px -20px rgba(0,0,0,.4),0 0 0 1px var(--line);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top;pointer-events:none;transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.1,1)}
+.dd.open .ddl{opacity:1;transform:none;pointer-events:auto}
+.ddl li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;cursor:pointer;font-weight:600;font-size:15px}
+.ddl li:hover,.ddl li.act{background:var(--w)}
+.ddl li em{font-style:normal;font-size:12.5px;color:var(--muted);margin-left:auto;font-weight:500}
+.ddl li svg{flex:none;width:16px;height:16px;opacity:0;margin-left:auto}
+.ddl li em+svg{margin-left:8px}
+.ddl li[aria-selected=true] svg{opacity:1}
+.dk .ddb{background:var(--m3);border-color:var(--lineD);color:#fff}
+.dk .ddb small{color:var(--mutD)}
+.dk .ddb[aria-expanded=true]{border-color:var(--amb);box-shadow:0 0 0 4px rgba(79,182,255,.14)}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:start}
+.comp{background:var(--m2);border-radius:26px;padding:clamp(22px,3vw,36px);border:1px solid var(--lineD)}
+.comp .g{display:grid;gap:12px}
+.bub{margin-top:20px;background:#DCF8C6;color:#111;border-radius:16px 16px 4px 16px;padding:14px 16px;font-size:15.5px;line-height:1.45}
+.bub small{display:block;text-align:right;font-size:11px;color:#55705a;margin-top:4px}
+.comp .btn{width:100%;margin-top:16px;padding:16px}
+.to{font-size:13px;color:var(--mutD);margin-top:10px;text-align:center}
+.foot{background:#000;color:#8a92a0;padding:60px 0 36px;font-size:14px}
+.foot .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+.foot h4{color:#fff;font-size:14px;margin-bottom:10px}
+.foot li{list-style:none;margin:4px 0}
+.foot .dn{grid-column:1/-1;border-top:1px solid #1a1e26;padding-top:22px;margin-top:20px;font-size:12.5px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform 1.1s cubic-bezier(.2,.8,.1,1)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:1000px){
+ .nav nav{display:none}.burger{display:block}
+ .glc,.sedi,.ct{grid-template-columns:1fr}.cars{grid-template-columns:1fr 1fr}.svs{grid-template-columns:1fr 1fr}
+ .m1,.m2,.m3,.m4{grid-column:span 12}.m1{min-height:300px}
+ .shead{flex-direction:column;align-items:flex-start}
+ .hero .sh{background:linear-gradient(0deg,rgba(7,10,18,.95) 25%,rgba(7,10,18,.3) 70%)}
+ .hc{align-items:flex-end;padding-bottom:170px}.hstat{display:none}
+ .amb{left:16px;right:16px;justify-content:space-between}
+ .sph{min-height:320px}
+}
+@media (max-width:640px){.wrap{width:calc(100% - 32px)}body{font-size:16px}.cars,.svs{grid-template-columns:1fr}.fl{grid-template-columns:1fr 1fr}.cnt{grid-column:1/-1;padding:12px 16px}.offer ul{grid-template-columns:1fr}.amb b{display:none}.foot .wrap{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="demo"><b>Demo di restyling</b> non ufficiale per Delta Motors S.p.A., realizzata da <a href="https://carlhost.com" target="_blank" rel="noopener">CarlHost</a>. Sedi, orari e parco auto dal sito attuale.</div>
-<header class="top"><a class="logo" href="#top">DELTA MOTORS</a>
-  <nav class="nav" aria-label="Principale"><a href="#parco">Parco auto</a><a href="#sedi">Sedi</a><a href="#marchi">Marchi</a><a class="wa" href="#whatsapp">WhatsApp</a></nav>
-</header>
+<div class="demo">Demo di restyling non ufficiale per Delta Motors S.p.A., realizzata da <a href="https://carlhost.com" target="_blank" rel="noopener">CarlHost</a>. Foto, auto, orari e offerte dal sito attuale.</div>
+<header class="nav" id="nav"><div class="wrap">
+ <a class="logo" href="#top" aria-label="Delta Motors, home"><b>DELTA MOTORS</b><span>Ancona, Montecosaro, Rimini</span></a>
+ <nav aria-label="Principale"><a class="nl" href="#glc">Nuova GLC</a><a class="nl" href="#parco">Parco auto</a><a class="nl" href="#motorsport">Motorsport</a><a class="nl" href="#sedi">Sedi</a><a class="nl" href="#servizi">Servizi</a>
+  <a class="btn ba" href="#scrivici"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Scrivici</a></nav>
+ <button class="burger" id="burger" aria-label="Apri menu"><i></i><i></i><i></i></button>
+</div></header>
+<div class="mm" id="mm" role="dialog" aria-label="Menu"><button class="x" id="mmx" aria-label="Chiudi menu">×</button><a href="#glc">Nuova GLC</a><a href="#parco">Parco auto</a><a href="#motorsport">Motorsport</a><a href="#sedi">Sedi</a><a href="#servizi">Servizi</a><a href="#scrivici">Scrivici</a></div>
+
 <main id="top">
-<section class="hero" aria-label="Le tre sedi Delta Motors">
-  <canvas id="gl" aria-hidden="true"></canvas>
-  <div class="labs" id="labs" aria-hidden="true"></div>
-  <div class="hc">
-    <h1 class="it rv">Tre sedi, un solo standard.</h1>
-    <p class="rv">Dal 2006 Delta Motors è concessionaria Mercedes-Benz, Hyundai, Sportequipe e ICH-X ad Ancona, Montecosaro e Rimini: vendita, noleggio, officina e carrozzeria.</p>
-    <div class="cta rv"><a class="btn w" href="#whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Scrivici su WhatsApp</a><a class="btn g" href="#parco">Il parco auto</a></div>
-  </div>
-  <div class="award rv"><b>Passione per l'eccellenza</b><span>Il motto di Delta Motors, dal 2006.</span></div>
+<section class="hero" id="hero">
+ <canvas id="gl" aria-hidden="true"></canvas><div class="sh"></div>
+ <div class="hc"><div class="wrap"><div class="l">
+  <div class="kick rv">Mercedes-Benz, Mercedes-AMG e Hyundai dal 2006</div>
+  <h1 class="rv">Passione per <span class="thin">l'eccellenza.</span></h1>
+  <p class="hsub rv">Vendita, noleggio, officina e carrozzeria ad Ancona, Montecosaro e Rimini. Scegli il colore della luce: è quella che ti accoglie dentro una Mercedes.</p>
+  <div class="hb rv"><a class="btn ba" href="#parco">Vedi il parco auto</a><a class="btn bo" href="#scrivici">Scrivici su WhatsApp</a></div>
+ </div></div></div>
+ <div class="hstat"><div class="wrap"><div><b>633</b><small>auto in vendita</small></div><div><b>3</b><small>sedi nelle Marche e in Romagna</small></div></div></div>
+ <div class="amb" role="group" aria-label="Colore della luce ambiente"><span>Luce ambiente</span><div class="sw" id="sw"></div><b id="swn">Ghiaccio</b></div>
+</section>
+
+<section class="sec dk" id="glc">
+ <div class="wrap glc">
+  <div class="rv"><div class="ph"><img id="glcimg" src="img/glc3.jpg" alt="Interni della nuova GLC elettrica con luce ambiente"></div>
+   <div class="thumbs" id="gth"><img src="img/glc3.jpg" alt="Plancia" class="on"><img src="img/glc2.jpg" alt="Frontale"><img src="img/glc1.jpg" alt="Interni"><img src="img/glc5.jpg" alt="In ricarica"></div></div>
+  <div class="rv"><div class="kick">Novità</div><h2 class="h2" style="margin-top:12px">Nuova GLC, <span class="thin">100% elettrica.</span></h2><p class="lead">L'icona dei SUV Mercedes-Benz rinasce elettrica, con intelligenza artificiale e interni pensati per farti sentire a casa. Provala in test drive da Delta Motors.</p>
+   <div class="offer"><div class="p">790 €<small>al mese</small></div><ul><li>Fino al <b>-13%</b> di sconto</li><li><b>35</b> canoni</li><li>Anticipo <b>14.384 €</b></li><li>TAN <b>4,50%</b>, TAEG <b>5,10%</b></li></ul><p class="nt">Con Mercedes-Benz Financial. Riscatto 36.744 €, 60.000 km totali. Dettagli e condizioni su delta-motors.it.</p></div>
+   <div class="hb"><a class="btn ba" target="_blank" rel="noopener" href="https://wa.me/393490637082?text=Buongiorno%2C%20vorrei%20prenotare%20un%20test%20drive%20della%20nuova%20GLC%20elettrica.">Prenota un test drive</a><a class="btn bo" target="_blank" rel="noopener" href="https://www.delta-motors.it/nuova-glc/">Dettagli offerta</a></div></div>
+ </div>
 </section>
 
 <section class="sec" id="parco">
-  <h2 class="it rv">Il parco auto, oggi.</h2>
-  <div class="stock rv">
-    <div class="n">636</div>
-    <div><div class="bars" id="bars"></div><p class="note">Vetture nuove, usate e km 0 online, lette dal sito attuale il 28 novembre 2026.</p></div>
-  </div>
+ <div class="wrap">
+  <div class="shead rv"><div><h2 class="h2">Il parco Mercedes-Benz</h2><p class="lead">Una selezione delle Mercedes nuove e usate oggi in vendita, con foto e prezzi reali. Ogni scheda apre l'annuncio completo.</p></div></div>
+  <div class="fl rv"><div class="dd" id="fT" data-label="Condizione"></div><div class="dd" id="fM" data-label="Modello"></div><div class="cnt"><b id="cnt">0</b>auto</div></div>
+  <div class="cars" id="cars"></div>
+  <div class="more"><a class="btn bk" href="https://www.delta-motors.it/auto/nuove-pronta-consegna+usate+km0/" target="_blank" rel="noopener">Tutte le 633 auto in vendita</a></div>
+ </div>
 </section>
 
-<section class="sec" id="sedi" style="padding-top:0">
-  <h2 class="it rv">Ancona, Montecosaro, Rimini.</h2>
-  <div class="sedi">
-    <article class="sd rv"><h3>Ancona</h3><span class="ad">Via Luigi Albertini 26</span><dl><dt>Vendita</dt><dd>lun-sab 9:00-13:00, 15:30-19:30</dd><dt>Officina</dt><dd>lun-ven 8:30-12:30, 14:30-18:30; sab 9:00-13:00</dd></dl><div class="row"><a href="tel:+390718047500">071 8047500</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/393457916202">WhatsApp</a></div></article>
-    <article class="sd rv"><h3>Montecosaro</h3><span class="ad">Via della Maggiola 30</span><dl><dt>Vendita</dt><dd>lun-sab 9:00-13:00, 15:30-19:30</dd><dt>Officina</dt><dd>lun-ven 8:30-12:30, 14:30-18:30</dd></dl><div class="row"><a href="tel:+3907331870008">0733 1870008</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/393493948667">WhatsApp</a></div></article>
-    <article class="sd rv"><h3>Rimini</h3><span class="ad">Via Norvegia 1</span><dl><dt>Vendita</dt><dd>lun-sab 9:00-13:00, 15:00-19:00</dd><dt>Officina</dt><dd>lun-ven 8:00-12:00, 14:00-18:00</dd></dl><div class="row"><a href="tel:+3905411817200">0541 1817200</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/393457916202">WhatsApp</a></div></article>
+<section class="sec dk" id="motorsport">
+ <div class="wrap">
+  <div class="shead rv"><div><div class="kick">Antonelli Motorsport</div><h2 class="h2" style="margin-top:12px">La stessa filosofia, <span class="thin">in pista.</span></h2><p class="lead">Delta Motors affianca Giuseppe Guirreri, pilota GT professionista del team Antonelli Motorsport: preparazione, concentrazione e ricerca del limite.</p></div><a class="btn bo rv" href="https://www.delta-motors.it/antonelli-motorsport/" target="_blank" rel="noopener">La storia di Giuseppe</a></div>
+  <div class="ms">
+   <figure class="m1 rv"><img src="img/gt1.jpg" alt="Mercedes-AMG GT3 numero 73 in pista" loading="lazy"><figcaption>Mercedes-AMG GT3, numero 73</figcaption></figure>
+   <figure class="m2 rv"><img src="img/gt2.jpg" alt="Festa sul rettilineo dopo la gara" loading="lazy"></figure>
+   <figure class="m3 rv"><img src="img/gt4.jpg" alt="Partenza sotto la pioggia" loading="lazy"></figure>
+   <div class="m4 rv"><h3 style="font-size:clamp(26px,2.6vw,38px)">Mercedes-AMG da Delta Motors</h3><p class="lead" style="margin-top:10px">Le AMG in pronta consegna e le promozioni dedicate, nelle tre sedi.</p><div class="hb"><a class="btn ba" href="https://www.delta-motors.it/mercedes-amg/" target="_blank" rel="noopener">Vedi le AMG</a></div></div>
   </div>
+ </div>
 </section>
 
-<section class="sec" id="marchi" style="padding-top:0">
-  <h2 class="it rv">I marchi.</h2>
-  <div class="brands rv">
-    <div><h3>Mercedes-Benz</h3><p>Auto, Mercedes-AMG, gamma elettrica e Mercedes-Benz Van.</p></div>
-    <div><h3>Hyundai</h3><p>Dalla i20 alla gamma Ioniq, nuove e km 0.</p></div>
-    <div><h3>Sportequipe e ICH-X</h3><p>I nuovi marchi, in vendita nelle sedi Delta Motors.</p></div>
-  </div>
+<section class="sec" id="sedi">
+ <div class="wrap">
+  <div class="shead rv"><div><h2 class="h2">Tre sedi, un solo standard</h2><p class="lead">Lo stato della vendita è aggiornato in tempo reale sugli orari di ogni sede.</p></div></div>
+  <div class="sedi"><figure class="sph rv"><img src="img/sh1.jpg" alt="Le Mercedes di Delta Motors al Passetto di Ancona" loading="lazy"><figcaption>Ancona, il Passetto</figcaption></figure><div class="slist" id="slist"></div></div>
+ </div>
 </section>
 
-<section class="dark" id="whatsapp"><div class="sec">
-  <div><h2 class="it">Scrivici, ti rispondiamo noi.</h2><p class="sub">Scegli sede e richiesta: il messaggio arriva al WhatsApp Business di Delta Motors. Mobile Service e soccorso stradale sono a un messaggio di distanza.</p></div>
-  <div class="box">
-    <div class="l">Sede</div><div class="chips" id="cS"><button class="on">Ancona</button><button>Montecosaro</button><button>Rimini</button></div>
-    <div class="l">Mi serve</div><div class="chips" id="cW"><button class="on">un preventivo Mercedes-Benz</button><button>un preventivo Hyundai</button><button>un'auto usata</button><button>il noleggio</button><button>l'officina</button></div>
-    <div class="bub" id="bub"></div><p class="route">Il messaggio arriva a: Delta Motors, WhatsApp Business</p>
-    <a class="btn w" id="go" href="#" target="_blank" rel="noopener">Apri WhatsApp</a>
-  </div>
-</div></section>
+<section class="sec" id="servizi" style="padding-top:0">
+ <div class="wrap">
+  <div class="shead rv"><div><h2 class="h2">Servizi</h2></div><a class="btn bk rv" href="https://www.delta-motors.it/prenotazione-officina/" target="_blank" rel="noopener">Prenota l'officina</a></div>
+  <div class="svs" id="svs"></div>
+ </div>
+</section>
+
+<section class="sec dk" id="scrivici">
+ <div class="wrap ct">
+  <div class="rv"><h2 class="h2">Scrivici, <span class="thin">ti rispondiamo noi.</span></h2><p class="lead">Scegli sede, marchio e richiesta: il messaggio arriva già pronto al WhatsApp Business di Delta Motors.</p></div>
+  <div class="comp rv"><div class="g"><div class="dd" id="cS" data-label="Sede"></div><div class="dd" id="cB" data-label="Marchio"></div><div class="dd" id="cW" data-label="Mi serve"></div></div>
+   <div class="bub"><span id="bub"></span><small>adesso</small></div>
+   <a class="btn ba" id="go" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Apri WhatsApp</a>
+   <p class="to">Arriva a: Delta Motors, +39 349 063 7082</p></div>
+ </div>
+</section>
 </main>
-<footer><div class="in"><div><b>Delta Motors S.p.A.</b><br>Via Luigi Albertini 26, Ancona · P.IVA 02310320425</div><div><b>Questa è una demo</b><br>Restyling dimostrativo non ufficiale, realizzato da CarlHost. Non indicizzato.</div></div></footer>
+
+<footer class="foot"><div class="wrap">
+ <div><div class="logo" style="color:#fff"><b>DELTA MOTORS</b></div><p style="margin-top:14px">Delta Motors S.p.A., Via Luigi Albertini 26, Ancona<br>P.IVA 02310320425</p></div>
+ <div><h4>Sedi</h4><ul><li>Ancona</li><li>Montecosaro</li><li>Rimini</li></ul></div>
+ <div><h4>Marchi</h4><ul><li>Mercedes-Benz e AMG</li><li>Hyundai</li><li>Sportequipe e ICH-X</li></ul></div>
+ <div class="dn"><b style="color:#fff">Questa è una demo.</b> Restyling dimostrativo non ufficiale realizzato da CarlHost. Marchi e immagini appartengono ai rispettivi titolari. Pagina non indicizzata.</div>
+</div></footer>
+
 <script>
-const ST=[["Mercedes-Benz",399],["Hyundai",110],["Sportequipe",23],["Audi",20],["ICH-X",15],["BMW",13],["Altri marchi",56]];
-const mx=399;document.getElementById("bars").innerHTML=ST.map(([n,c])=>`<div class="bar"><span>${n}</span><i style="width:${c/mx*100}%"></i><b>${c}</b></div>`).join("");
-let s="Ancona",w="un preventivo Mercedes-Benz";
-function upd(){const t=`Salve, vorrei ${w} presso la sede Delta Motors di ${s}.`;document.getElementById("bub").textContent=t;document.getElementById("go").href="https://wa.me/393490637082?text="+encodeURIComponent(t);}
-[["cS",v=>s=v],["cW",v=>w=v]].forEach(([id,f])=>document.getElementById(id).addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;x.parentNode.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));f(x.textContent);upd();}));upd();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+const $=s=>document.querySelector(s),WA="393490637082",wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const chk='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>',chev='<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>';
+function DD(el,opts,val,onch,sub){const id=el.id+"L";
+ el.innerHTML=`<button type="button" class="ddb" aria-haspopup="listbox" aria-expanded="false" aria-controls="${id}"><small>${el.dataset.label}</small><b></b>${chev}</button><ul class="ddl" role="listbox" id="${id}">${opts.map((o,i)=>`<li role="option" aria-selected="false"><span>${o}</span>${sub&&sub[i]!==undefined?`<em>${sub[i]}</em>`:""}${chk}</li>`).join("")}</ul>`;
+ const b=el.querySelector(".ddb"),li=[...el.querySelectorAll("li")];let cur=Math.max(0,opts.indexOf(val)),act=cur;
+ const set=(i,f)=>{cur=i;li.forEach((x,k)=>x.setAttribute("aria-selected",k===i));b.querySelector("b").textContent=opts[i];if(f)onch(opts[i],i)};
+ const hi=i=>{act=(i+li.length)%li.length;li.forEach((x,k)=>x.classList.toggle("act",k===act));li[act].scrollIntoView({block:"nearest"})};
+ const open=o=>{document.querySelectorAll(".dd.open").forEach(d=>{if(d!==el){d.classList.remove("open");d.querySelector(".ddb").setAttribute("aria-expanded","false")}});el.classList.toggle("open",o);b.setAttribute("aria-expanded",o);if(o)hi(cur)};
+ b.onclick=()=>open(!el.classList.contains("open"));
+ b.onkeydown=e=>{const o=el.classList.contains("open");if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();if(!o)open(true);else hi(act+(e.key==="ArrowDown"?1:-1))}else if((e.key==="Enter"||e.key===" ")&&o){e.preventDefault();set(act,true);open(false)}else if(e.key==="Escape")open(false)};
+ li.forEach((x,k)=>{x.onclick=()=>{set(k,true);open(false);b.focus()};x.onmousemove=()=>hi(k)});set(cur,false);
+ return{set:v=>{const i=opts.indexOf(v);if(i>=0)set(i,false)}};}
+document.addEventListener("click",e=>{if(!e.target.closest(".dd"))document.querySelectorAll(".dd.open").forEach(d=>{d.classList.remove("open");d.querySelector(".ddb").setAttribute("aria-expanded","false")})});
+
+/* ambient light colours */
+const AMB=[["Ghiaccio","#4FB6FF"],["Polare","#E6EEFF"],["Ametista","#8A6BFF"],["Ambra","#FFB347"],["Rosso AMG","#FF3B47"],["Smeraldo","#2EE6A8"]];
+$("#sw").innerHTML=AMB.map((a,i)=>`<button style="--c:${a[1]}" aria-label="${a[0]}" aria-pressed="${i===0}" data-i="${i}"></button>`).join("");
+$("#sw").onclick=e=>{const b=e.target.closest("button");if(!b)return;const a=AMB[+b.dataset.i];document.querySelectorAll("#sw button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#swn").textContent=a[0];document.documentElement.style.setProperty("--amb",a[1]);window.setAmb&&window.setAmb(a[1])};
+$("#gth").onclick=e=>{const im=e.target.closest("img");if(!im)return;$("#glcimg").src=im.src;$("#glcimg").alt=im.alt;document.querySelectorAll("#gth img").forEach(x=>x.classList.toggle("on",x===im))};
+
+/* stock (real Mercedes listings from delta-motors.it) */
+const ST=[["Vito Furgone Pro 114 CDI Long","nuova",36300,49725,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/0yKu8q72D5XIirEm.jpeg","https://www.delta-motors.it/auto/nuove-pronta-consegna/ancona/mercedes-benz/vito/diesel/vito-furgone-pro-114-cdi-long/10782962/","Vito"],["Vito Furgone Pro 114 CDI Long","nuova",36300,49725,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/F4fuBtFmIQzHkHrJ.jpeg","https://www.delta-motors.it/auto/nuove-pronta-consegna/ancona/mercedes-benz/vito/diesel/furgone-pro-114-cdi-long/1000580560/","Vito"],["Classe A 180 D","nuova",30422,37100,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/rPhqZBOAKaidcLpj.jpeg","https://www.delta-motors.it/auto/nuove-pronta-consegna/macerata/mercedes-benz/classe-a/diesel/a-180-d/1000372643/","Classe A"],["Classe A W177 A 180 D Automatic","nuova",38747,null,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/Gr9iuGr1XIv8L1sO.jpeg","https://www.delta-motors.it/auto/nuove-pronta-consegna/ancona/mercedes-benz/classe-a/diesel/w177-a-180-d-automatic/1001034603/","Classe A"],["Classe A 180 D Progressive Extra","nuova",32018,39046,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/s9BmcHcE5N8BwOoS.jpeg","https://www.delta-motors.it/auto/nuove-pronta-consegna/ancona/mercedes-benz/classe-a/diesel/a-180-d-progressive-extra/1000780315/","Classe A"],["Sprinter Telaio 317Cdi 37/35 Pro","nuova",40000,54097,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/gEDoXiZoXqt45YpL.jpeg","https://www.delta-motors.it/auto/nuove-pronta-consegna/rimini/mercedes-benz/sprinter/diesel/telaio-317cdi-37-35-pro/10581983/","Sprinter"],["Sprinter Telaio 317Cdi 37/35 Pro","nuova",40200,54307,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/XpZH69zeJyyyxfWs.jpeg","https://www.delta-motors.it/auto/nuove-pronta-consegna/ancona/mercedes-benz/sprinter/diesel/sprinter-telaio-317cdi-37-35-pro/1000341882/","Sprinter"],["Classe A 180 D AMG Line Extra","nuova",33789,41206,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/IxrADe2ib9kUbbDX.jpeg","https://www.delta-motors.it/auto/nuove-pronta-consegna/ancona/mercedes-benz/classe-a/diesel/a-180-d-amg-line-extra/1000893367/","Classe A"],["Classe A 180 D AMG Line Extra","nuova",41877,null,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/7yJ6BYlBuWLQkYfl.jpeg","https://www.delta-motors.it/auto/nuove-pronta-consegna/macerata/mercedes-benz/classe-a/diesel/180-d-amg-line-extra/1000984969/","Classe A"],["Classe B - W247 2018 B 180 D Premium Auto","usata",16750,18425,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/rXYhcRohsXtiSwjC.jpeg","https://www.delta-motors.it/auto/usate/macerata/mercedes-benz/classe-b/diesel/w247-2018-b-180-d-premium-auto/1000260336/","Classe B"],["GLC Classe (X253) 220 D 4Matic Sport","usata",17500,19250,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/95KnH8CgCrMLRUmC.jpeg","https://www.delta-motors.it/auto/usate/macerata/mercedes-benz/glc/diesel/classe-x253-220-d-4matic-sport/10856851/","GLC"],["Classe C (W/S205) C 220 D S.w. Exclusive","usata",17650,19415,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/FSJERN22Nv6rLbIr.jpeg","https://www.delta-motors.it/auto/usate/macerata/mercedes-benz/classe-c/diesel/w-s205-c-220-d-s-w-exclusive/1000484181/","Classe C"],["Classe A (W177) A 180 D Automatic Sport","usata",17750,19525,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/t4GeUbcLKGxhx2XW.jpeg","https://www.delta-motors.it/auto/usate/macerata/mercedes-benz/classe-a/diesel/w177-a-180-d-automatic-sport/1000069003/","Classe A"],["Classe A - W177 2018 A 180 D Business Auto","usata",18750,20625,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/nNZigXqog9QOoLe1.jpeg","https://www.delta-motors.it/auto/usate/ancona/mercedes-benz/classe-a/diesel/w177-2018-a-180-d-business-auto/1000935276/","Classe A"],["GLA GLA-X156 2017 200 D Sport Auto","usata",19250,21175,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/GdQf2mLm4Fetadt8.jpeg","https://www.delta-motors.it/auto/usate/macerata/mercedes-benz/gla/diesel/gla-x156-2017-200-d-sport-auto/10880170/","GLA"],["Classe A - V177 2018 A 180 D Premium Auto","usata",19850,21835,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/C4zMtJHKVcTIXq8U.jpeg","https://www.delta-motors.it/auto/usate/macerata/mercedes-benz/classe-a/diesel/v177-2018-a-180-d-premium-auto/1000221381/","Classe A"],["Classe C Sw 180 D Business Extra Auto","usata",21850,24035,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/yaK5fGFYM7HnMCkn.jpeg","https://www.delta-motors.it/auto/usate/ancona/mercedes-benz/classe-c/diesel/c-sw-180-d-business-extra-auto/1000777147/","Classe C"],["GLC - X253 250 D Sport 4Matic Auto","usata",22600,24860,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/iEhJASO6dArpDnym.jpeg","https://www.delta-motors.it/auto/usate/rimini/mercedes-benz/glc/diesel/x253-250-d-sport-4matic-auto/1000683648/","GLC"],["GLC - X253 250 D Executive 4Matic Auto","usata",23500,25850,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/7Ff4pV4e2KqFJIVS.jpeg","https://www.delta-motors.it/auto/usate/ancona/mercedes-benz/glc/diesel/x253-250-d-executive-4matic-auto/1001000814/","GLC"],["GLC - X253 2019 220 D Sport 4Matic Auto","usata",23900,26290,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/r7k3XLOLexEh07XG.jpeg","https://www.delta-motors.it/auto/usate/macerata/mercedes-benz/glc/diesel/x253-2019-220-d-sport-4matic-auto/1000164314/","GLC"],["Cla S.brake Cla Shooting Brake 200 D Premium","usata",24750,27225,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/tKf66VZ8Hf8YStZl.jpeg","https://www.delta-motors.it/auto/usate/macerata/mercedes-benz/cla-s-brake/diesel/cla-shooting-brake-200-d-premium/1000010658/","CLA"],["Cla S.brake Sh.brake - X118 Shooting Brake 200 D Premium Auto","usata",24750,27225,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/znVwTaPbLCvZTlPq.jpeg","https://www.delta-motors.it/auto/usate/rimini/mercedes-benz/cla-s-brake/diesel/sh-brake-x118-shooting-brake-200-d-premium-auto/1000341868/","CLA"],["Glb - X247 2019 200 D Premium Easy Tech Auto","usata",25400,27940,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/mvPfpwEFgMSzTRuN.jpeg","https://www.delta-motors.it/auto/usate/ancona/mercedes-benz/glb/diesel/x247-2019-200-d-premium-easy-tech-auto/1000387271/","Altro"],["GLA GLA-H247 2020 200 D Sport Plus Auto","usata",25800,28380,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/yEuDnecvmgN3n9Zo.jpeg","https://www.delta-motors.it/auto/usate/rimini/mercedes-benz/gla/diesel/gla-h247-2020-200-d-sport-plus-auto/1000403745/","GLA"],["Classe C Classe C-S206 Sw 2021 C Sw 220 D Mhev Premium Pro ...","usata",25850,28435,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/vNs2cBbo7XY8FTCk.jpeg","https://www.delta-motors.it/auto/usate/macerata/mercedes-benz/classe-c/diesel/classe-c-s206-sw-2021-c-sw-220-d-mhev-premium-pro-auto/1000074447/","Classe C"],["GLC - X253 220 D Sport 4Matic Auto","usata",26300,28930,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/FYZvqfi04enfmJll.jpeg","https://www.delta-motors.it/auto/usate/ancona/mercedes-benz/glc/diesel/x253-220-d-sport-4matic-auto/1000795202/","GLC"],["GLA 200 D Progressive Advanced","km0",38700,49368,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/13nDgHQ4qBVknUCC.jpeg","https://www.delta-motors.it/auto/km0/ancona/mercedes-benz/gla/diesel/200-d-progressive-advanced/10536678/","GLA"],["Sprinter Furgone 317Cdi 43/35 Pro","km0",41900,65934,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/N9nAxDoIuEG3zItA.jpeg","https://www.delta-motors.it/auto/km0/rimini/mercedes-benz/sprinter/diesel/sprinter-furgone-317cdi-43-35-pro/10768627/","Sprinter"],["Sprinter Furgone 317Cdi 43/35 Pro","km0",42500,66129,"https://cdn.dealerk.it/dealer/datafiles/vehicle/images/480x0/2069/QyxRBW9qx9p6u0fx.jpeg","https://www.delta-motors.it/auto/km0/macerata/mercedes-benz/sprinter/diesel/furgone-317cdi-43-35-pro/10646511/","Sprinter"]];
+const fs={t:"Tutte",m:"Tutti i modelli"};const fmt=n=>n?n.toLocaleString("it-IT")+" €":"";
+function rs(){const L=ST.filter(c=>(fs.t==="Tutte"||c[1]===fs.t.toLowerCase().replace("km 0","km0"))&&(fs.m==="Tutti i modelli"||c[6]===fs.m));$("#cnt").textContent=L.length;
+ $("#cars").innerHTML=L.slice(0,12).map(c=>`<a class="car" href="${c[5]}" target="_blank" rel="noopener"><div class="im"><img src="${c[4]}" alt="Mercedes-Benz ${c[0]}" loading="lazy"></div><div class="bd"><span class="tg ${c[1]}">${c[1]==="km0"?"Km 0":c[1]}</span><b>Mercedes-Benz ${c[0]}</b><div class="pr"><strong>${fmt(c[2])}</strong>${c[3]?`<s>${fmt(c[3])}</s>`:""}</div></div></a>`).join("")||`<p style="color:var(--muted)">Nessuna auto con questi filtri: scrivici, la cerchiamo per te.</p>`}
+const fams=["Tutti i modelli",...[...new Set(ST.map(c=>c[6]))].filter(x=>x!=="Altro").sort()];
+DD($("#fT"),["Tutte","Nuova","Usata","Km 0"],"Tutte",v=>{fs.t=v;rs()});DD($("#fM"),fams,fams[0],v=>{fs.m=v;rs()},fams.map(f=>f==="Tutti i modelli"?String(ST.length):String(ST.filter(c=>c[6]===f).length)));rs();
+
+/* sedi live */
+const SEDI=[{n:"Ancona",a:"Via Luigi Albertini 26",t:"071 8047500",v:[[1,6,[[9,13],[15.5,19.5]]]],h:[["Vendita","lun-sab 9:00-13:00, 15:30-19:30"],["Officina","lun-ven 8:30-12:30, 14:30-18:30; sab 9:00-13:00"]]},
+ {n:"Montecosaro",a:"Via della Maggiola 30",t:"0733 1870008",v:[[1,6,[[9,13],[15.5,19.5]]]],h:[["Vendita","lun-sab 9:00-13:00, 15:30-19:30"],["Officina","lun-ven 8:30-12:30, 14:30-18:30"]]},
+ {n:"Rimini",a:"Via Norvegia 1",t:"0541 1817200",v:[[1,6,[[9,13],[15,19]]]],h:[["Vendita","lun-sab 9:00-13:00, 15:00-19:00"],["Officina","lun-ven 8:00-12:00, 14:00-18:00"]]}];
+const op=s=>{const d=new Date(),wd=d.getDay()||7,t=d.getHours()+d.getMinutes()/60;return s.v.some(([a,b,sl])=>wd>=a&&wd<=b&&sl.some(([x,y])=>t>=x&&t<y))};
+$("#slist").innerHTML=SEDI.map(s=>{const o=op(s);return`<div class="sd rv"><div class="top"><h3>${s.n}</h3><span class="st${o?" open":""}"><i></i>${o?"Vendita aperta":"Vendita chiusa"}</span></div><p>${s.a}</p><div class="hr">${s.h.map(h=>`<span>${h[0]}</span><b style="font-weight:600">${h[1]}</b>`).join("")}</div><div class="ac"><a class="btn bk" href="tel:+39${s.t.replace(/\s/g,"")}">${s.t}</a><a class="btn bl" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Delta Motors "+s.a+" "+s.n)}">Indicazioni</a></div></div>`}).join("");
+
+/* services */
+const SV=[["Mercedes-Benz Mobile Service","L'assistenza che arriva da te, con soccorso stradale dedicato.","mercedes-benz-mobile-service/"],["Carrozzeria Mercedes-Benz","Riparazioni con ricambi originali e standard della casa.","carrozzeria-mercedes-benz/"],["Noleggio","Noleggio Mercedes-Benz e Hyundai per privati e aziende.","noleggio-auto-mercedes-benz/"],["Business Solution","Soluzioni dedicate alle aziende e alle flotte.","new_businesssolution/"],["Ricambi e accessori","Originali Mercedes-Benz, anche su ordinazione.","new_ricambiaccessori/"],["Offerte service","Promozioni su tagliandi e manutenzione.","offerte-service/"]];
+$("#svs").innerHTML=SV.map(s=>`<a class="sv rv" href="https://www.delta-motors.it/${s[2]}" target="_blank" rel="noopener"><b>${s[0]}</b><span>${s[1]}</span><em>Scopri</em></a>`).join("");
+
+/* composer */
+const C={s:"Ancona",b:"Mercedes-Benz",w:"un preventivo"};
+function cu(){const t=`Buongiorno, vorrei ${C.w} per ${C.b}, presso la sede Delta Motors di ${C.s}.`;$("#bub").textContent=t;$("#go").href=wa(t)}
+DD($("#cS"),SEDI.map(s=>s.n),"Ancona",v=>{C.s=v;cu()});
+DD($("#cB"),["Mercedes-Benz","Mercedes-AMG","Mercedes-Benz Van","Hyundai","Sportequipe","ICH-X"],"Mercedes-Benz",v=>{C.b=v;cu()});
+DD($("#cW"),["un preventivo","un test drive","un'auto usata","informazioni sul noleggio","prenotare l'officina","il Mobile Service"],"un preventivo",v=>{C.w=v;cu()});cu();
+
+const nav=$("#nav"),db=$(".demo"),hero=$("#hero");
+function onS(){nav.style.top=Math.max(0,db.offsetHeight-scrollY)+"px";nav.classList.toggle("solid",scrollY>hero.offsetHeight-90)}
+addEventListener("scroll",onS,{passive:true});addEventListener("resize",onS);onS();
+$("#burger").onclick=()=>$("#mm").classList.add("open");$("#mmx").onclick=()=>$("#mm").classList.remove("open");document.querySelectorAll("#mm a").forEach(a=>a.onclick=()=>$("#mm").classList.remove("open"));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 </script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module">
 import * as THREE from "three";
-import {RoomEnvironment} from "three/addons/environments/RoomEnvironment.js";
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const canvas=document.getElementById("gl"),labs=document.getElementById("labs");
-let r;try{r=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});}catch(e){}
-if(r){
-r.setPixelRatio(Math.min(devicePixelRatio,2));r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.1;
-const scene=new THREE.Scene();const pm=new THREE.PMREMGenerator(r);scene.environment=pm.fromScene(new RoomEnvironment(),.04).texture;
-const cam=new THREE.PerspectiveCamera(32,1,.1,100);cam.position.set(0,0,13);
-// background glow points inside the glass to show refraction
-const G=new THREE.Group();scene.add(G);
-const sh=new THREE.Shape();const R=2.6;for(let i=0;i<3;i++){const a=Math.PI/2+i*Math.PI*2/3;const x=Math.cos(a)*R,y=Math.sin(a)*R;i?sh.lineTo(x,y):sh.moveTo(x,y);}sh.closePath();
-const hole=new THREE.Path();const r2=1.55;for(let i=0;i<3;i++){const a=Math.PI/2+i*Math.PI*2/3;const x=Math.cos(a)*r2,y=Math.sin(a)*r2;i?hole.lineTo(x,y):hole.moveTo(x,y);}hole.closePath();sh.holes.push(hole);
-const geo=new THREE.ExtrudeGeometry(sh,{depth:.9,bevelEnabled:true,bevelThickness:.18,bevelSize:.16,bevelSegments:8,curveSegments:24});geo.center();
-const glass=new THREE.MeshPhysicalMaterial({color:0xffffff,metalness:0,roughness:.04,transmission:1,thickness:1.4,ior:1.48,iridescence:.6,iridescenceIOR:1.3,clearcoat:1,attenuationColor:new THREE.Color(0xbfe3f2),attenuationDistance:3});
-const delta=new THREE.Mesh(geo,glass);G.add(delta);
-// streaks behind (visible through glass)
-const streakM=new THREE.MeshBasicMaterial({color:0x9FD0E6,transparent:true,opacity:.6});
-const streaks=new THREE.Group();for(let i=0;i<26;i++){const m=new THREE.Mesh(new THREE.PlaneGeometry(.04+Math.random()*.06,6+Math.random()*6),streakM.clone());m.material.opacity=.15+Math.random()*.45;m.position.set(-6+Math.random()*12,0,-3-Math.random()*3);m.rotation.z=.5;streaks.add(m);}scene.add(streaks);
-// vertex orbs = the three sedi
-const orbM=new THREE.MeshBasicMaterial({color:0xffffff});const orbs=[];
-const names=[["Rimini","Via Norvegia 1"],["Ancona","Via Albertini 26"],["Montecosaro","Via della Maggiola 30"]];
-for(let i=0;i<3;i++){const a=Math.PI/2+i*Math.PI*2/3;const o=new THREE.Mesh(new THREE.SphereGeometry(.09,16,12),orbM);o.position.set(Math.cos(a)*(R+.25),Math.sin(a)*(R+.25),.5);G.add(o);
- const el=document.createElement("div");el.className="lb";el.innerHTML=`<b>${names[i][0]}</b>${names[i][1]}`;labs.appendChild(el);orbs.push({o,el,a});}
-const key=new THREE.DirectionalLight(0xffffff,2);key.position.set(4,6,8);scene.add(key);
-function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();G.position.x=w>900?2.8:0;G.position.y=w>900?-.35:.9;const s=w<600?.65:.82;G.scale.setScalar(s);}
-addEventListener("resize",resize);resize();
-let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;},{passive:true});
-const clock=new THREE.Clock();const v=new THREE.Vector3();
-function frame(){const t=reduce?0:clock.getElapsedTime();
- G.rotation.y+=((mx*.8+Math.sin(t*.35)*.35)-G.rotation.y)*.05;G.rotation.x+=((my*.5+Math.sin(t*.27)*.15)-G.rotation.x)*.05;G.rotation.z=Math.sin(t*.2)*.06;
- streaks.children.forEach((m,i)=>{m.position.x+=(reduce?0:.01+i*.0004);if(m.position.x>7)m.position.x=-7;});
- orbs.forEach(o=>{o.o.getWorldPosition(v);v.project(cam);const lx=(v.x*.5+.5)*canvas.clientWidth,ly=(-v.y*.5+.5)*canvas.clientHeight;const off=o.a===Math.PI/2?-34:34;o.el.style.left=lx+"px";o.el.style.top=(ly+off)+"px";});
- r.render(scene,cam);requestAnimationFrame(frame);}
-frame();
+const canvas=document.getElementById("gl"),hero=document.getElementById("hero");
+let R;try{R=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:"high-performance"})}catch(e){}
+if(R){
+R.setPixelRatio(Math.min(devicePixelRatio,1.75));R.setClearColor(0,0);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,100);
+const U={uT:{value:0},uC:{value:new THREE.Color("#4FB6FF")},uIn:{value:0}};
+const VS=`varying vec2 vU;varying vec3 vN;varying vec3 vV;void main(){vU=uv;vec4 mv=modelViewMatrix*vec4(position,1.);vN=normalize(normalMatrix*normal);vV=normalize(-mv.xyz);gl_Position=projectionMatrix*mv;}`;
+const core=(o,glow)=>new THREE.ShaderMaterial({uniforms:{...U,uO:{value:o},uG:{value:glow}},transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,vertexShader:VS,
+ fragmentShader:`uniform float uT,uO,uG,uIn;uniform vec3 uC;varying vec2 vU;varying vec3 vN;varying vec3 vV;
+ void main(){float fr=pow(1.-abs(dot(vN,vV)),uG>.5?1.6:.6);float flow=pow(.5+.5*sin(vU.x*28.-uT*1.6+uO*6.),8.);float base=.35+flow*1.4;
+  float ends=smoothstep(0.,.08,vU.x)*smoothstep(1.,.92,vU.x);float rev=smoothstep(uIn*1.15-.15,uIn*1.15,vU.x);ends*=1.-rev;
+  vec3 c=mix(uC,vec3(1.),flow*.55);float a=(uG>.5?.05*(1.-fr)+.025:.9*fr+.25)*base*ends;
+  gl_FragColor=vec4(c*a,a);}`});
+const curves=[];
+for(let i=0;i<9;i++){const pts=[];const yo=(i-4)*.42,ph=i*.7;for(let k=0;k<=12;k++){const x=-16+k*2.8;pts.push(new THREE.Vector3(x,yo+Math.sin(k*.7+ph)*1.4+Math.cos(k*.33+i)*.6,Math.sin(k*.5+ph*1.3)*2.4-2))}
+ const c=new THREE.CatmullRomCurve3(pts);curves.push(c);
+ scene.add(new THREE.Mesh(new THREE.TubeGeometry(c,260,.035,8,false),core(i*.37,0)));
+ scene.add(new THREE.Mesh(new THREE.TubeGeometry(c,200,.32,10,false),core(i*.37,1)))}
+/* sparkles */
+const SN=500,sp=new Float32Array(SN*3);for(let i=0;i<SN;i++){sp[i*3]=(Math.random()-.5)*34;sp[i*3+1]=(Math.random()-.5)*12;sp[i*3+2]=(Math.random()-.5)*10-3}
+const sg=new THREE.BufferGeometry();sg.setAttribute("position",new THREE.BufferAttribute(sp,3));
+const sc=document.createElement("canvas");sc.width=sc.height=32;const sx=sc.getContext("2d"),gr=sx.createRadialGradient(16,16,0,16,16,16);gr.addColorStop(0,"#fff");gr.addColorStop(1,"rgba(255,255,255,0)");sx.fillStyle=gr;sx.fillRect(0,0,32,32);
+const spm=new THREE.PointsMaterial({size:.07,map:new THREE.CanvasTexture(sc),transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,color:0x4FB6FF,opacity:.7});const spk=new THREE.Points(sg,spm);scene.add(spk);
+let W=1,H=1,mob=false;
+function size(){W=hero.clientWidth;H=hero.clientHeight;mob=W<1000;R.setSize(W,H,false);cam.aspect=W/H;if(!mob)cam.setViewOffset(W,H,-W*.12,0,W,H);else cam.setViewOffset(W,H,0,-H*.16,W,H);cam.updateProjectionMatrix()}
+size();addEventListener("resize",size);
+const target=new THREE.Color("#4FB6FF");window.setAmb=c=>target.set(c);
+let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+const T0=performance.now();let vis=true;new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(hero);
+function frame(){const t=(performance.now()-T0)/1000;U.uT.value=reduce?2:t;U.uIn.value=reduce?1:Math.min(1,t/2.4);U.uC.value.lerp(target,.06);spm.color.copy(U.uC.value);
+ spk.rotation.y=t*.01;cam.position.set(mx*1.6,-my*1+Math.sin(t*.15)*.3,10.5+(mob?4:0));cam.lookAt(0,0,-2);
+ scene.rotation.z=Math.sin(t*.1)*.04-.08;R.render(scene,cam)}
+function tick(){requestAnimationFrame(tick);if(vis)frame()}
+tick();window.__g={frame};
 }
 </script>
 </body>
